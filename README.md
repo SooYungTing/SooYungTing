@@ -53,60 +53,62 @@
 
 <div align="center">
   
-  <table>
-    <tr>
-      <td align="center" width="100">
-        <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="55" height="55" />
-        <br>Java
-      </td>
-      <td align="center" width="100">
-        <img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="55" height="55" />
-        <br>JavaScript
-      </td>
-      <td align="center" width="100">
-        <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="55" height="55" />
-        <br>Python
-      </td>
-      <td align="center" width="100">
-        <img src="https://techstack-generator.vercel.app/ts-icon.svg" alt="TypeScript" width="55" height="55" />
-        <br>TypeScript
-      </td>
-      <td align="center" width="100">
-        <img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="55" height="55" />
-        <br>React
-      </td>
-      <td align="center" width="100">
-        <img src="https://techstack-generator.vercel.app/mysql-icon.svg" alt="MySQL" width="55" height="55" />
-        <br>MySQL
-      </td>
-    </tr>
-    <tr>
+  
+<table>
+  <tr>
     <td align="center" width="100">
-        <img src="https://skillicons.dev/icons?i=matlab" alt="MATLAB" width="55" height="55" />
-        <br>MATLAB
-      </td>
-      <td align="center" width="100">
-        <img src="https://skillicons.dev/icons?i=nodejs" width="55" height="55" alt="NodeJS" />
-        <br>Node.js
-      </td>
-      <td align="center" width="100">
-        <img src="https://skillicons.dev/icons?i=spring" width="55" height="55" alt="Spring" />
-        <br>Spring
-      </td>
-      <td align="center" width="100">
-        <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="Docker" width="55" height="55" />
-        <br>Docker
-      </td>
-      <td align="center" width="100">
-        <img src="https://skillicons.dev/icons?i=git" width="55" height="55" alt="Git" />
-        <br>Git
-      </td>
-      <td align="center" width="100">
-        <img src="https://skillicons.dev/icons?i=vscode" width="55" height="55" alt="VSCode" />
-        <br>VS Code
-      </td>
-    </tr>
-  </table>
+      <img src="https://skillicons.dev/icons?i=java" alt="Java" width="55" height="55" />
+      <br>Java
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="55" height="55" />
+      <br>JavaScript
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=python" alt="Python" width="55" height="55" />
+      <br>Python
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" width="55" height="55" />
+      <br>TypeScript
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=react" alt="React" width="55" height="55" />
+      <br>React
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="55" height="55" />
+      <br>MySQL
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=matlab" alt="MATLAB" width="55" height="55" />
+      <br>MATLAB
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="55" height="55" />
+      <br>Node.js
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=spring" alt="Spring" width="55" height="55" />
+      <br>Spring
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=docker" alt="Docker" width="55" height="55" />
+      <br>Docker
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=git" alt="Git" width="55" height="55" />
+      <br>Git
+    </td>
+    <td align="center" width="100">
+      <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="55" height="55" />
+      <br>VS Code
+    </td>
+  </tr>
+</table>
+
   
 </div>
 
